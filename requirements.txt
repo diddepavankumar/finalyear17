@@ -1,0 +1,13 @@
+streamlit
+torch
+transformers
+pillow
+gTTS
+googletrans==4.0.0-rc1
+numpy
+pydantic
+boto3
+crewai
+chromadb
+cohere
+tokenizers
